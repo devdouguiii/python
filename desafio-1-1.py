@@ -12,5 +12,3 @@ print("TOTAL                R$ 28,89")
 print("=============================")
 print("Pagamento aprovado.")
 print("Obrigado e volte sempre!")
-
-
